@@ -1,4 +1,4 @@
-# Clinical Trial Participant Matching — EHR Data Pipeline (R + SQL)
+# Clinical Trial Participant Matching - EHR Data Pipeline (R + SQL)
 
 A data pipeline that identifies patients eligible for a clinical trial directly from electronic health records (EHR), using SQL for the data logic and R for orchestration, analysis, and visualization.
 
