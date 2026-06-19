@@ -1,0 +1,11 @@
+# Generated database (rebuilt by 01_build_database.R)
+output/clinical.db
+
+# macOS
+.DS_Store
+
+# R artifacts
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
